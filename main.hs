@@ -23,8 +23,8 @@ main = do
   let joinB = joinList ['a','b'] ['c','d','e']
   print $ assert "Join chars" ['a','b','c','d','e'] joinB
 
-  let joinC = joinList ["hello","world"] ["foo","bar"]
-  print $ assert "Join strings" ["hello","world","foo","bar"] joinC
+  let joinC = joinList ["hello","world"] ["Rido","Rokhe"]
+print $ assert "Join strings" ["hello","world","Rido","Rokhe"] joinC
 
   let joinD = joinList [] [True,False,True]
   print $ assert "Join empty with booleans" [True,False,True] joinD
